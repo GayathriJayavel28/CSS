@@ -2,3 +2,30 @@ inline css
 internal css
 external css--link tag use to connect html and css file
 better choice to use external css
+typography---text related styles
+1rem=16px, 2rem=32px---font size
+font style---normal, italic
+text-align---left, right, center, justify
+text-decoration---underline, overline, line-through, none
+text-transform---uppercase, lowercase, capitalize
+text indent---indent the first line of a paragraph
+font-family---specify the font of the text
+font-weight---bold, normal, bolder, lighter, 100, 200, ..., 900
+text shadow---add shadow to the text---px px px color(50px 50px 50px green)
+line-height---space between lines of text
+text-decoration-line
+
+CSS SELECTORS
+1) simple SELECTORS
+2) combinator SELECTORS
+3) pseudo-class SELECTORS
+4) pseudo-element SELECTORS
+5) attribute SELECTORS
+
+--Simple Selectors--
+1) Type Selector---h1, p, div, span
+2) ID Selector--- # idName
+3) Class Selector--- .className (most used)
+4) Universal Selector--- *
+5) Grouping Selector---h1, p, div { color: red; }
+

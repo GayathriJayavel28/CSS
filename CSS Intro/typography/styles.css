@@ -1,0 +1,38 @@
+p{
+    color: blue;    /* TAG | ELEMENT SELECTOR */
+}
+#p1{
+    background-color: lightseagreen;  /* ID SELECTOR */
+}
+#p3{
+    font-family: monospace;     
+}
+.p4{
+    color: red;        /* CLASS SELECTOR */
+}
+#con{
+    background-color: lightgreen;
+}
+.p5{
+    text-transform: capitalize;
+    text-decoration: underline;
+    /* text-shadow: 10px 10px 3px rgba(9, 9, 9, 0.5); */
+    text-decoration-thickness: 3px;
+}
+
+*{
+    font-family: Arial, Helvetica, sans-serif;    /* UNIVERSAL SELECTOR */
+}
+h2, h3{
+    background-color: rgb(38, 10, 143);    /* GROUPING SELECTOR */
+    color: white;
+
+}
+
+span{
+    color: rgb(8, 8, 8);
+    background-color: rgb(161, 161, 31);
+
+
+
+}
